@@ -1,4 +1,8 @@
 # Matriz curricular
+
+## Módulo introdutório
+- [Módulo 00 — Mentalidade Hacker (Hacker Mindset)](00-mentalidade-hacker.md)
+
 | Domínio | Competências | Evidência de aprendizagem |
 |---|---|---|
 | Fundamentos | TCP/IP, DNS, HTTP, Linux, Windows, programação, Git | Explicar fluxo de rede e permissões |
@@ -14,4 +18,4 @@
 | Especialidades | mobile, IoT, OT/ICS, firmware, segurança física, privacidade, fraude | Modelos de ameaça por domínio |
 | IA | prompt injection, segurança de agentes, avaliação, governança | Avaliação com dados sintéticos |
 ## Progressão
-Fundamentos → aplicação → defesa → especialização → pesquisa. Avaliar cada competência por explicação, prática autorizada, evidência e revisão. Nenhuma competência é considerada dominada apenas por leitura.
+Mentalidade investigativa → fundamentos → aplicação → defesa → especialização → pesquisa. Avaliar cada competência por explicação, prática autorizada, evidência e revisão. Nenhuma competência é considerada dominada apenas por leitura.
